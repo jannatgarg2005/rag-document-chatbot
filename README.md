@@ -1,4 +1,5 @@
 **RAG Document Chatbot PRO**
+
 Deployed application
 A Retrieval-Augmented Generation application that allows users to upload PDF documents and ask questions about their contents using natural language.
 An AI-powered PDF question-answering chatbot built using Retrieval-Augmented Generation (RAG), LangChain, Google Gemini API, and FAISS. Enables users to upload documents, retrieve relevant information through semantic search, and receive context-aware answers through an interactive Streamlit application.
